@@ -1,0 +1,1 @@
+{"name":"krikbuzz-live","version":"1.0.0","private":true,"description":"Live cricket match centre with realtime feed, predictions, chat, and grounded match answers.","scripts":{"start":"node server.js","dev":"node --watch server.js"},"engines":{"node":">=20"},"dependencies":{"better-sqlite3":"^11.8.1","express":"^4.21.2","jsonwebtoken":"^9.0.2","ws":"^8.18.0"}}
